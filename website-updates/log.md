@@ -6,3 +6,4 @@
 | 2026-11-17 | fixed-vs-variable-home-loan | Fixed vs variable home loan: how to decide | fixed vs variable home loan / should I fix my mortgage |
 | 2026-11-22 | first-home-buyer-guide-nsw | Refresh: verified NSW duty/FHOG/5% scheme figures; added direct answer, at-a-glance summary, eligibility & residence rules, regional caps, worked example, 4 new FAQs, new internal links | first home buyer NSW 2026 / first home buyer grants NSW |
 | 2026-11-25 | guarantor-home-loans | Guarantor home loans: how a family guarantee works | guarantor home loan / family guarantee home loan |
+| 2026-12-02 | buying-off-the-plan-finance | Buying off the plan in Sydney: finance checklist | buying off the plan finance / off the plan home loan Sydney |
