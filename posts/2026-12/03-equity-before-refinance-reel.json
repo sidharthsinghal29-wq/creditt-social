@@ -1,0 +1,10 @@
+{
+  "slides": [
+    {"kicker": "Home values, Nov 2026", "big": "-8.5%", "text": "National values below their peak (Cotality)"},
+    {"kicker": "Refinancing?", "text": "A new lender values your home as it is today"},
+    {"kicker": "Check first", "points": ["Estimate your home's value", "Work out your LVR", "Over 80%? Ask about LMI"]},
+    {"cta": true, "text": "Free chat: creditt.com.au"}
+  ],
+  "footer": "General information only. Not personal advice.",
+  "seconds_per_slide": 3.6
+}
