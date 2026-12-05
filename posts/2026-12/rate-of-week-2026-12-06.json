@@ -1,0 +1,12 @@
+{
+  "source": "Newcastle Permanent home loan interest rates page, rates effective 9am Sunday 06/12/2026",
+  "as_at_line": "Rates as at 6 December 2026, subject to change",
+  "rates": [
+    {"label": "Variable", "rate": "6.44% p.a.", "comparison": "6.48% p.a.",
+     "lender": "Newcastle Permanent", "product": "Real Deal Home Loan (Special)",
+     "conditions": "LVR 80% or less · new borrowings of $150,000+ · fees & criteria apply"},
+    {"label": "Fixed · 3 years", "rate": "6.49% p.a.", "comparison": "8.08% p.a.",
+     "lender": "Newcastle Permanent", "product": "Premium Plus Package Fixed Rate",
+     "conditions": "LVR 80% or less · package loan · reverts to package variable rate"}
+  ]
+}
