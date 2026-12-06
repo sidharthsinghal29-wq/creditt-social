@@ -1,0 +1,10 @@
+{
+  "slides": [
+    {"kicker": "RBA decides Tue 8 Dec", "big": "95%", "text": "Of experts tip a hold at 4.85% (Finder)"},
+    {"kicker": "2027 outlook", "text": "Experts are split: some tip cuts, some another rise"},
+    {"kicker": "Before the break", "points": ["Budget for today's rate", "Check what rises added", "Ask for a rate review"]},
+    {"cta": true, "text": "Free chat: creditt.com.au"}
+  ],
+  "footer": "General information only. Not personal advice.",
+  "seconds_per_slide": 3.6
+}
