@@ -1,0 +1,27 @@
+{
+  "slides": [
+    {
+      "kicker": "Business finance",
+      "big": "10.9%",
+      "text": "Business credit growth, year to October (RBA data)"
+    },
+    {
+      "kicker": "Still renting?",
+      "text": "Three checks before your business buys its own premises"
+    },
+    {
+      "kicker": "Before you sign",
+      "points": [
+        "Compare rent with owning costs",
+        "Plan for a bigger deposit",
+        "Keep cash for slow months"
+      ]
+    },
+    {
+      "cta": true,
+      "text": "Free chat: creditt.com.au"
+    }
+  ],
+  "footer": "General information only. Not personal advice.",
+  "seconds_per_slide": 3.6
+}
