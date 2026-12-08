@@ -1,0 +1,10 @@
+{
+  "slides": [
+    {"kicker": "RBA decision", "big": "4.85%", "text": "Cash rate held today"},
+    {"kicker": "What it means", "text": "No new rise to pass on. But five 2026 rises still bite."},
+    {"kicker": "What to do now", "points": ["Variable? Ask for a rate review", "Coming off fixed? Compare early", "Buying? Re-check pre-approval"]},
+    {"cta": true, "text": "Free chat: creditt.com.au"}
+  ],
+  "footer": "General information only. Not personal advice.",
+  "seconds_per_slide": 3.6
+}
