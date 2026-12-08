@@ -9,3 +9,4 @@
 | 2026-12-02 | buying-off-the-plan-finance | Buying off the plan in Sydney: finance checklist | buying off the plan finance / off the plan home loan Sydney |
 | 2026-12-02 | sydney-property-rates-snapshot | New monthly data page: Sydney Property & Rates Snapshot (Dec 2026 edition, Nov data); blog card, calculators link, sitemap | sydney property market data / RBA cash rate / sydney home values (backlink asset) |
 | 2026-12-08 | how-much-can-i-borrow | Refresh: direct answer and at-a-glance summary; APRA 3% buffer (confirmed 25 Nov 2026) and debt-to-income limit added; updated HECS-HELP treatment; worked example; 3 new FAQs; new internal links | how much can I borrow / borrowing power 2026 |
+| 2026-12-09 | interest-only-vs-principal-and-interest | Interest only vs principal and interest: a guide for investors | interest only vs principal and interest investment loan |
