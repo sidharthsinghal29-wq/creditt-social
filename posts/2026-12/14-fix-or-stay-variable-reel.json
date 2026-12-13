@@ -1,0 +1,10 @@
+{
+  "slides": [
+    {"kicker": "Week to 7 Dec", "big": "11", "text": "Lenders trimmed some fixed rates (Canstar)"},
+    {"kicker": "Rates on hold", "text": "The RBA held the cash rate at 4.85% on 8 December"},
+    {"kicker": "Before you fix", "points": ["Weigh certainty vs flexibility", "Ask about a split loan", "Get a rate review"]},
+    {"cta": true, "text": "Free chat: creditt.com.au"}
+  ],
+  "footer": "General information only. Not personal advice.",
+  "seconds_per_slide": 3.6
+}
