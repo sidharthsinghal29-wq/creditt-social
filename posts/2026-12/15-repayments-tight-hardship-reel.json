@@ -1,0 +1,10 @@
+{
+  "slides": [
+    {"kicker": "Mortgage stress", "big": "30.9%", "text": "of mortgage holders at risk (Roy Morgan, Oct 2026)"},
+    {"kicker": "Repayments tight?", "text": "Talk to your lender before you miss a payment"},
+    {"kicker": "What can help", "points": ["Call the hardship team early", "Ask about changing repayments", "Free financial counselling"]},
+    {"cta": true, "text": "Free chat: creditt.com.au"}
+  ],
+  "footer": "General information only. Not personal advice.",
+  "seconds_per_slide": 3.6
+}
