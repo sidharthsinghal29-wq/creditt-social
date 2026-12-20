@@ -1,0 +1,10 @@
+{
+  "slides": [
+    {"kicker": "Property market", "big": "42 days", "text": "Median time to sell nationally, longest since 2020"},
+    {"kicker": "Bigger discounts", "text": "Average vendor discount now 5.0%, up from 3.1% a year ago (Cotality)"},
+    {"kicker": "Buying in 2027?", "points": ["Have your finance ready", "Budget with a buffer", "Allow for a low valuation"]},
+    {"cta": true, "text": "Free chat: creditt.com.au"}
+  ],
+  "footer": "General information only. Not personal advice.",
+  "seconds_per_slide": 3.6
+}
