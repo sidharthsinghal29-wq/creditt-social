@@ -1,0 +1,10 @@
+{
+  "slides": [
+    {"kicker": "Business finance", "big": "~Half", "text": "of small business credit is secured by homes"},
+    {"kicker": "Finance is tight", "text": "About 1 in 5 small businesses found finance hard to get (RBA)"},
+    {"kicker": "Before you sign", "points": ["Ask about other security", "Borrow only what you need", "Get your numbers ready"]},
+    {"cta": true, "text": "Free chat: creditt.com.au"}
+  ],
+  "footer": "General information only. Not personal advice.",
+  "seconds_per_slide": 3.6
+}
