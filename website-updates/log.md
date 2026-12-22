@@ -12,3 +12,4 @@
 | 2026-12-09 | interest-only-vs-principal-and-interest | Interest only vs principal and interest: a guide for investors | interest only vs principal and interest investment loan |
 | 2026-12-16 | using-equity-to-buy-investment-property | Using equity to buy an investment property | using equity to buy investment property / usable equity |
 | 2026-12-22 | first-home-buyers | Refresh: direct-answer intro with verified Dec 2026 NSW stamp duty, 5% Deposit Scheme and FHOG figures; new at-a-glance section incl. single-parent 2% and Help to Buy income limits; 3 new feature blocks; FAQs expanded 3→7 (JSON-LD synced); North Shore context; 9 new internal links; sources and disclaimer; new title/meta | first home buyer loans Sydney / first home buyer NSW 2026 |
+| 2026-12-23 | bonus-overtime-commission-income-home-loan | How lenders assess bonus, commission and overtime income | bonus overtime commission income home loan / do banks count overtime |
