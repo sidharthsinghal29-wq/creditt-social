@@ -1,0 +1,10 @@
+{
+  "slides": [
+    {"kicker": "First home buyers", "big": "5%", "text": "Record share of new home loans with 5% or less deposit"},
+    {"kicker": "Past 12 months", "text": "$20.5 billion lent to owner-occupiers with 5% or less down (APRA via Canstar)"},
+    {"kicker": "Before you buy", "points": ["Check your area's price cap", "Save for stamp duty and costs", "Allow for a low valuation"]},
+    {"cta": true, "text": "Free chat: creditt.com.au"}
+  ],
+  "footer": "General information only. Not personal advice.",
+  "seconds_per_slide": 3.6
+}
