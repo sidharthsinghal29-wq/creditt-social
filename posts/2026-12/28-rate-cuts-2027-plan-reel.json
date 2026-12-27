@@ -1,0 +1,10 @@
+{
+  "slides": [
+    {"kicker": "Rates update", "big": "4.85%", "text": "RBA held in December, ready to move either way"},
+    {"kicker": "2027 forecasts", "text": "Big four banks tip two to four cuts. CBA warns a February rise is possible"},
+    {"kicker": "What to do now", "points": ["Budget at today's rate", "Keep repayments if rates fall", "Rate review in January"]},
+    {"cta": true, "text": "Free chat: creditt.com.au"}
+  ],
+  "footer": "General information only. Not personal advice.",
+  "seconds_per_slide": 3.6
+}
