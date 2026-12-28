@@ -1,0 +1,10 @@
+{
+  "slides": [
+    {"kicker": "After five rate rises", "big": "$68m", "text": "Extra interest a day for variable borrowers"},
+    {"kicker": "No safety net", "text": "Canstar estimates 13 to 15% of mortgage holders have no buffer"},
+    {"kicker": "Start in January", "points": ["Reset your budget", "Auto transfer on payday", "Use offset or redraw"]},
+    {"cta": true, "text": "Free chat: creditt.com.au"}
+  ],
+  "footer": "General information only. Not personal advice.",
+  "seconds_per_slide": 3.6
+}
